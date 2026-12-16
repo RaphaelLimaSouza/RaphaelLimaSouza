@@ -76,6 +76,3 @@ Selenium 4 + Java 17 + JUnit 5, RestAssured, Allure e execução paralela. 23 te
 | **CTI CrossBox** | Site para um box de cross training em Belford Roxo (RJ) | Web |
 | **GeradorVoz** | Ferramenta para gerar narração em áudio a partir de texto | — |
 
-<p align="center">
-  <a href="https://github.com/RaphaelLimaSouza?tab=repositories"><img height="160" src="https://github-readme-stats.vercel.app/api?username=RaphaelLimaSouza&show_icons=true&count_private=true&include_all_commits=true&hide_rank=true&locale=pt-br&hide_border=true&bg_color=101010&title_color=FE6A00&text_color=D8D6D1&icon_color=FE6A00&custom_title=Atividade%20no%20GitHub" alt="Estatísticas do GitHub" /></a>
-</p>
