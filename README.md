@@ -135,12 +135,8 @@ Ferramenta para gerar narração em áudio a partir de texto.
 ## 📊 GitHub
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=RaphaelLimaSouza&show_icons=true&count_private=true&include_all_commits=true&locale=pt-br&theme=github_dark&hide_border=true&title_color=3fb950&icon_color=58a6ff" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=RaphaelLimaSouza&show_icons=true&count_private=true&include_all_commits=true&hide_rank=true&locale=pt-br&theme=github_dark&hide_border=true&title_color=3fb950&icon_color=58a6ff" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RaphaelLimaSouza&layout=compact&locale=pt-br&theme=github_dark&hide_border=true&title_color=3fb950" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=RaphaelLimaSouza&bg_color=0d1117&color=58a6ff&line=3fb950&point=bc8cff&area=true&hide_border=true" width="95%" />
 </p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:bc8cff,50:58a6ff,100:3fb950&height=120&section=footer" />
