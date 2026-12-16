@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="880" height="470" viewBox="0 0 880 470">
+  <defs>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3fb950"/>
+      <stop offset="50%" stop-color="#58a6ff"/>
+      <stop offset="100%" stop-color="#bc8cff"/>
+    </linearGradient>
+    <style>
+      text { font-family: 'Fira Code','JetBrains Mono',Consolas,'Courier New',monospace; font-size: 15px; }
+      .p  { fill: #3fb950; font-weight: 700; }
+      .c  { fill: #e6edf3; }
+      .o  { fill: #8b949e; }
+      .h  { fill: #58a6ff; font-weight: 700; }
+      .ok { fill: #3fb950; }
+      .ms { fill: #6e7681; }
+      .y  { fill: #d29922; }
+      .pu { fill: #bc8cff; }
+      .l  { opacity: 0; animation: in .35s ease-out forwards; }
+      @keyframes in { from { opacity: 0; transform: translateX(-8px); } to { opacity: 1; transform: translateX(0); } }
+      .cur { animation: blink 1s steps(1) infinite; }
+      @keyframes blink { 50% { opacity: 0; } }
+      .border { animation: hue 6s linear infinite; }
+      @keyframes hue { 0% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: -400; } }
+      .bar { transform-origin: 0 0; transform: scaleX(0); animation: grow 1.6s ease-out forwards; }
+      @keyframes grow { to { transform: scaleX(1); } }
+    </style>
+  </defs>
+
+  <!-- janela -->
+  <rect x="10" y="10" width="860" height="450" rx="14" fill="#0d1117"/>
+  <rect class="border" x="10" y="10" width="860" height="450" rx="14" fill="none" stroke="url(#glow)" stroke-width="2" stroke-dasharray="300 100"/>
+  <rect x="11" y="11" width="858" height="38" rx="13" fill="#161b22"/>
+  <rect x="11" y="36" width="858" height="13" fill="#161b22"/>
+  <circle cx="36" cy="30" r="6.5" fill="#ff5f56"/>
+  <circle cx="58" cy="30" r="6.5" fill="#ffbd2e"/>
+  <circle cx="80" cy="30" r="6.5" fill="#27c93f"/>
+  <text x="440" y="35" text-anchor="middle" class="o" style="font-size:13px">raphael@qa: ~/carreira — zsh</text>
+
+  <!-- 1 -->
+  <text x="34" y="82" class="l" style="animation-delay:.3s"><tspan class="p">raphael@qa</tspan><tspan class="c">:~$ whoami</tspan></text>
+  <text x="34" y="106" class="l" style="animation-delay:.9s"><tspan class="h">Raphael Lima de Souza</tspan><tspan class="o"> — Analista de QA Sênior · Rio de Janeiro, BR</tspan></text>
+
+  <!-- 2 -->
+  <text x="34" y="142" class="l" style="animation-delay:1.6s"><tspan class="p">raphael@qa</tspan><tspan class="c">:~$ cat stack.txt</tspan></text>
+  <text x="34" y="166" class="l" style="animation-delay:2.2s"><tspan class="y">testes</tspan><tspan class="c" x="114">Cypress · TypeScript · Appium · WebdriverIO · BrowserStack · Selenium</tspan></text>
+  <text x="34" y="188" class="l" style="animation-delay:2.5s"><tspan class="y">ci/cd</tspan><tspan class="c" x="114">Azure DevOps · Pipelines YAML · Kubernetes · Git</tspan></text>
+  <text x="34" y="210" class="l" style="animation-delay:2.8s"><tspan class="y">código</tspan><tspan class="c" x="114">TypeScript · JavaScript · Python · Java · SQL · Next.js</tspan></text>
+
+  <!-- 3 -->
+  <text x="34" y="246" class="l" style="animation-delay:3.5s"><tspan class="p">raphael@qa</tspan><tspan class="c">:~$ npx cypress run --spec carreira.cy.ts</tspan></text>
+  <text x="54" y="272" class="l" style="animation-delay:4.3s"><tspan class="o">Running: </tspan><tspan class="c">carreira.cy.ts</tspan></text>
+  <text x="54" y="296" class="l" style="animation-delay:4.9s"><tspan class="ok">✓ </tspan><tspan class="c">automatiza testes E2E web e mobile em dispositivos reais </tspan><tspan class="ms">(312ms)</tspan></text>
+  <text x="54" y="318" class="l" style="animation-delay:5.4s"><tspan class="ok">✓ </tspan><tspan class="c">coloca a qualidade dentro do pipeline de CI/CD </tspan><tspan class="ms">(205ms)</tspan></text>
+  <text x="54" y="340" class="l" style="animation-delay:5.9s"><tspan class="ok">✓ </tspan><tspan class="c">transforma bug em relato claro, com passo a passo </tspan><tspan class="ms">(148ms)</tspan></text>
+  <text x="54" y="362" class="l" style="animation-delay:6.4s"><tspan class="ok">✓ </tspan><tspan class="c">constrói produto próprio do zero: </tspan><tspan class="pu">FinClara</tspan><tspan class="ms"> (187ms)</tspan></text>
+
+  <g class="l" style="animation-delay:7.0s">
+    <rect x="34" y="380" width="812" height="8" rx="4" fill="#21262d"/>
+    <rect class="bar" x="34" y="380" width="812" height="8" rx="4" fill="url(#glow)" style="animation-delay:7.0s"/>
+  </g>
+  <text x="34" y="410" class="l" style="animation-delay:8.4s"><tspan class="ok" style="font-weight:700">4 passing</tspan><tspan class="o"> · 0 failing · </tspan><tspan class="h">pronto para o próximo desafio 🚀</tspan></text>
+
+  <!-- prompt final -->
+  <text x="34" y="440" class="l" style="animation-delay:9s"><tspan class="p">raphael@qa</tspan><tspan class="c">:~$ </tspan></text>
+  <g class="l" style="animation-delay:9s"><rect class="cur" x="163" y="427" width="9" height="17" fill="#e6edf3"/></g>
+</svg>
