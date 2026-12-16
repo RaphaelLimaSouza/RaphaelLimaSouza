@@ -38,7 +38,7 @@
 
   <!-- 1 -->
   <text x="34" y="82" class="l" style="animation-delay:.3s"><tspan class="p">raphael@qa</tspan><tspan class="c">:~$ whoami</tspan></text>
-  <text x="34" y="106" class="l" style="animation-delay:.9s"><tspan class="h">Raphael Lima de Souza</tspan><tspan class="o"> — Analista de QA Sênior · Rio de Janeiro, BR</tspan></text>
+  <text x="34" y="106" class="l" style="animation-delay:.9s"><tspan class="h">Raphael Lima de Souza</tspan><tspan class="o"> — QA Sênior &amp; Tech Lead · Rio de Janeiro, BR</tspan></text>
 
   <!-- 2 -->
   <text x="34" y="142" class="l" style="animation-delay:1.6s"><tspan class="p">raphael@qa</tspan><tspan class="c">:~$ cat stack.txt</tspan></text>

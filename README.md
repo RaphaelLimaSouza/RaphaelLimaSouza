@@ -1,9 +1,9 @@
 <!-- ============ CAPA ============ -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:3fb950,50:58a6ff,100:bc8cff&height=210&section=header&text=Raphael%20Lima&fontSize=62&fontColor=ffffff&fontAlignY=36&desc=QA%20S%C3%AAnior%20%C2%B7%20Automa%C3%A7%C3%A3o%20de%20Testes%20%C2%B7%20Qualidade%20de%20ponta%20a%20ponta&descAlignY=58&descSize=18&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:3fb950,50:58a6ff,100:bc8cff&height=210&section=header&text=Raphael%20Lima&fontSize=62&fontColor=ffffff&fontAlignY=36&desc=QA%20S%C3%AAnior%20%26%20Tech%20Lead%20%C2%B7%20Automa%C3%A7%C3%A3o%20de%20Testes&descAlignY=58&descSize=18&animation=fadeIn" />
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=3FB950&center=true&vCenter=true&width=640&lines=Encontro+o+bug+antes+do+cliente+%F0%9F%90%9B;Cypress+%2B+TypeScript+%7C+Appium+%7C+BrowserStack;Qualidade+dentro+do+pipeline+de+CI%2FCD;Construindo+o+FinClara+%F0%9F%92%B8" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=3FB950&center=true&vCenter=true&width=640&lines=QA+S%C3%AAnior+%26+Tech+Lead;Encontro+o+bug+antes+do+cliente+%F0%9F%90%9B;Cypress+%2B+TypeScript+%7C+Appium+%7C+BrowserStack;Qualidade+dentro+do+pipeline+de+CI%2FCD;Construindo+o+FinClara+%F0%9F%92%B8" alt="Typing SVG" />
   </a>
 </p>
 
@@ -22,12 +22,12 @@
 
 ## 🧪 Sobre mim
 
-Analista de QA no **mercado financeiro**, cuidando da qualidade de uma plataforma de investimentos com versões web e mobile.
+QA Sênior e Tech Lead no **mercado financeiro**, cuidando da qualidade de uma plataforma de investimentos com versões web e mobile.
 Meu foco é **automação que roda de verdade no pipeline**, não só no computador de quem escreveu.
 
 ```yaml
 nome: Raphael Lima de Souza
-cargo: Analista de QA Sênior
+cargo: QA Sênior & Tech Lead
 area: Mercado financeiro · plataforma de investimentos
 hoje:
   - Testes E2E web com Cypress + TypeScript
@@ -55,6 +55,31 @@ paralelo: Fundador do FinClara e da Lima Digital
   <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" />
   <img src="https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white" />
 </p>
+
+---
+
+## 🏆 Portfólios públicos de automação
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🧪 [portfolio-qa-cypress](https://github.com/RaphaelLimaSouza/portfolio-qa-cypress)
+Cypress + TypeScript (E2E e API), Postman/Newman e pipeline no Azure DevOps.
+
+![Cypress](https://img.shields.io/badge/Cypress-17202C?style=flat-square&logo=cypress) ![TS](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) ![Azure](https://img.shields.io/badge/Azure_Pipelines-0078D7?style=flat-square&logo=azurepipelines)
+
+</td>
+<td width="50%" valign="top">
+
+### ☕ [portfolio-qa-selenium-java](https://github.com/RaphaelLimaSouza/portfolio-qa-selenium-java)
+Selenium 4 + Java 17 + JUnit 5, RestAssured, Allure e execução paralela.
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white) ![RestAssured](https://img.shields.io/badge/RestAssured-3B8B3B?style=flat-square) ![Azure](https://img.shields.io/badge/Azure_Pipelines-0078D7?style=flat-square&logo=azurepipelines)
+
+</td>
+</tr>
+</table>
 
 ---
 
