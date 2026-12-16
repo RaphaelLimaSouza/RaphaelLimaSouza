@@ -1,5 +1,5 @@
 <!-- ============ CAPA ============ -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:3fb950,50:58a6ff,100:bc8cff&height=210&section=header&text=Raphael%20Lima&fontSize=62&fontColor=ffffff&fontAlignY=36&desc=QA%20S%C3%AAnior%20%26%20Tech%20Lead%20%C2%B7%20Automa%C3%A7%C3%A3o%20de%20Testes&descAlignY=58&descSize=18&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:3fb950,50:58a6ff,100:bc8cff&height=210&section=header&text=Raphael%20Lima&fontSize=62&fontColor=ffffff&fontAlignY=36&desc=QA%20S%C3%AAnior%20%26amp%3B%20Tech%20Lead%20%C2%B7%20Automa%C3%A7%C3%A3o%20de%20Testes&descAlignY=58&descSize=18&animation=fadeIn" />
 
 <p align="center">
   <a href="https://git.io/typing-svg">
