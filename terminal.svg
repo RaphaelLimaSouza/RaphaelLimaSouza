@@ -46,8 +46,8 @@
   <!-- 2 -->
   <text x="34" y="142" class="l" style="animation-delay:1.6s"><tspan class="p">raphael@qa</tspan><tspan class="c">:~$ cat stack.txt</tspan></text>
   <text x="34" y="166" class="l" style="animation-delay:2.2s"><tspan class="y">testes</tspan><tspan class="c" x="114">Cypress · TypeScript · Appium · WebdriverIO · BrowserStack · Selenium</tspan></text>
-  <text x="34" y="188" class="l" style="animation-delay:2.5s"><tspan class="y">ci/cd</tspan><tspan class="c" x="114">Azure DevOps · Pipelines YAML · Kubernetes · Git</tspan></text>
-  <text x="34" y="210" class="l" style="animation-delay:2.8s"><tspan class="y">código</tspan><tspan class="c" x="114">TypeScript · JavaScript · Python · Java · SQL · Next.js</tspan></text>
+  <text x="34" y="188" class="l" style="animation-delay:2.5s"><tspan class="y">ci/cd</tspan><tspan class="c" x="114">Azure DevOps · GitHub Actions · Docker · Selenium Grid · Git</tspan></text>
+  <text x="34" y="210" class="l" style="animation-delay:2.8s"><tspan class="y">código</tspan><tspan class="c" x="114">TypeScript · JavaScript · Java · Python · SQL</tspan></text>
 
   <!-- 3 -->
   <text x="34" y="246" class="l" style="animation-delay:3.5s"><tspan class="p">raphael@qa</tspan><tspan class="c">:~$ npx cypress run --spec carreira.cy.ts</tspan></text>
@@ -55,7 +55,7 @@
   <text x="54" y="296" class="l" style="animation-delay:4.9s"><tspan class="ok">✓ </tspan><tspan class="c">automatiza testes E2E web e mobile em dispositivos reais </tspan><tspan class="ms">(312ms)</tspan></text>
   <text x="54" y="318" class="l" style="animation-delay:5.4s"><tspan class="ok">✓ </tspan><tspan class="c">coloca a qualidade dentro do pipeline de CI/CD </tspan><tspan class="ms">(205ms)</tspan></text>
   <text x="54" y="340" class="l" style="animation-delay:5.9s"><tspan class="ok">✓ </tspan><tspan class="c">transforma bug em relato claro, com passo a passo </tspan><tspan class="ms">(148ms)</tspan></text>
-  <text x="54" y="362" class="l" style="animation-delay:6.4s"><tspan class="ok">✓ </tspan><tspan class="c">constrói produto próprio do zero: </tspan><tspan class="pu">FinClara</tspan><tspan class="ms"> (187ms)</tspan></text>
+  <text x="54" y="362" class="l" style="animation-delay:6.4s"><tspan class="ok">✓ </tspan><tspan class="c">acelera a análise de testes com IA: </tspan><tspan class="pu">skills e MCP</tspan><tspan class="ms"> (187ms)</tspan></text>
 
   <g class="l" style="animation-delay:7.0s">
     <rect x="34" y="380" width="812" height="8" rx="4" fill="#21262d"/>
