@@ -60,11 +60,28 @@ Selenium 4 + Java 21 + JUnit 5, RestAssured, Selenium Grid em Docker e relatóri
 </tr>
 </table>
 
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**[portfolio-qa-jmeter](https://github.com/RaphaelLimaSouza/portfolio-qa-jmeter)**
+
+Performance com Apache JMeter: smoke, carga e estresse na API ServeRest, quality gate por taxa de erro e p95 e relatório HTML publicado no GitHub Pages.
+
+<a href="https://jmeter.apache.org"><img src="https://img.shields.io/badge/JMeter-171717?style=flat-square&logo=apachejmeter&logoColor=FE6A00" alt="JMeter" /></a> <a href="https://github.com/features/actions"><img src="https://img.shields.io/badge/GitHub_Actions-171717?style=flat-square&logo=githubactions&logoColor=FE6A00" alt="GitHub Actions" /></a> <a href="https://azure.microsoft.com/products/devops"><img src="https://img.shields.io/badge/Azure_DevOps-171717?style=flat-square&logo=azuredevops&logoColor=FE6A00" alt="Azure DevOps" /></a>
+
+</td>
+<td width="50%" valign="top">
+
 **[qa-skills](https://github.com/RaphaelLimaSouza/qa-skills)** · IA aplicada a testes
 
-Skills para o Claude gerar casos de teste, abrir bugs, criar massa de dados, revisar o que a IA gerou e montar o relatório de execução, no padrão do time e com validação automática no GitHub Actions.
+Skills para o Claude gerar casos de teste, abrir bugs, criar massa de dados, revisar o que a IA gerou e montar o relatório de execução, com validação automática no GitHub Actions.
 
 <a href="https://docs.claude.com/en/docs/agents-and-tools/agent-skills/overview"><img src="https://img.shields.io/badge/Agent_Skills-171717?style=flat-square&logo=anthropic&logoColor=FE6A00" alt="Agent Skills" /></a> <a href="https://www.python.org"><img src="https://img.shields.io/badge/Python-171717?style=flat-square&logo=python&logoColor=FE6A00" alt="Python" /></a> <a href="https://github.com/features/actions"><img src="https://img.shields.io/badge/GitHub_Actions-171717?style=flat-square&logo=githubactions&logoColor=FE6A00" alt="GitHub Actions" /></a>
+
+</td>
+</tr>
+</table>
 
 ## Projetos privados
 
