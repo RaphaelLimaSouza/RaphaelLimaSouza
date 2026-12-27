@@ -3,8 +3,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/raphael-lima-souza/"><img src="https://img.shields.io/badge/LinkedIn-171717?style=for-the-badge&logo=linkedin&logoColor=FE6A00" alt="LinkedIn" /></a>
   <a href="mailto:phaelju@gmail.com"><img src="https://img.shields.io/badge/E--mail-171717?style=for-the-badge&logo=gmail&logoColor=FE6A00" alt="E-mail" /></a>
-  <a href="https://github.com/RaphaelLimaSouza/portfolio-qa-cypress"><img src="https://img.shields.io/badge/Portf%C3%B3lio_Cypress-171717?style=for-the-badge&logo=cypress&logoColor=FE6A00" alt="Portfólio Cypress" /></a>
-  <a href="https://github.com/RaphaelLimaSouza/portfolio-qa-selenium-java"><img src="https://img.shields.io/badge/Portf%C3%B3lio_Selenium-171717?style=for-the-badge&logo=selenium&logoColor=FE6A00" alt="Portfólio Selenium" /></a>
+  <a href="#portfólio-em-30-segundos"><img src="https://img.shields.io/badge/Portf%C3%B3lio-171717?style=for-the-badge&logo=github&logoColor=FE6A00" alt="Portfólio" /></a>
 </p>
 
 <a href="https://www.linkedin.com/in/raphael-lima-souza/"><img src="./terminal.svg" alt="Currículo do Raphael rodando como um teste no terminal" width="100%" /></a>
@@ -12,85 +11,63 @@
 ## Sobre
 
 QA Sênior e Tech Lead no **mercado financeiro**, responsável pela qualidade de uma plataforma de investimentos com versões web e mobile.
-Meu foco é **automação que roda de verdade no pipeline**: testes E2E, testes mobile em dispositivos reais e automação do fluxo de release no Azure DevOps.
+Desenho a estratégia de testes, construo a automação e coloco tudo para rodar **dentro do pipeline**, com portões de qualidade que impedem a release de sair quebrada.
 
 | | |
 |---|---|
-| **Atuação** | Estratégia de testes, automação E2E/API/mobile e liderança técnica de QA |
-| **Hoje** | Cypress + TypeScript · Appium/WebdriverIO no BrowserStack · pipelines YAML e automação de releases em Python |
-| **Estudando** | Kubernetes · testes de API · qualidade em pipelines |
+| **Atuação** | Estratégia de testes baseada em risco · automação web, API, mobile e performance · liderança técnica de QA |
+| **Hoje** | Cypress + TypeScript · Appium/WebdriverIO em dispositivos reais · pipelines YAML no Azure DevOps · automação de releases em Python |
+| **IA no dia a dia** | Skills e MCP para gerar casos de teste, massa de dados e relatórios, sempre com revisão humana |
+| **Estudando** | Playwright e agentes de teste com IA |
 | **Local** | Rio de Janeiro, Brasil |
+
+## Como eu penso qualidade
+
+- **Risco antes de cobertura.** Primeiro decido o que pode quebrar e quanto custa se quebrar; depois decido o que automatizar e o que *não* automatizar.
+- **Cada teste na camada certa.** Regra de negócio em API, jornada crítica em E2E, mobile no aparelho e performance com meta definida. Menos testes lentos, mais sinal.
+- **Qualidade que barra a release.** Lint, tipos, testes e limites de performance rodam a cada push. Se passar do limite, o pipeline reprova.
+- **IA acelera, eu valido.** Uso IA para tirar o trabalho repetitivo do caminho e meço quanto do que ela gera é descartado. Teste que ninguém revisou não entra.
+- **Evidência para quem decide.** Relatório publicado, histórico de execuções e resumo direto no pipeline: o time vê o resultado sem precisar me perguntar.
+
+## Portfólio em 30 segundos
+
+Todos os projetos rodam no GitHub Actions a cada commit. Onde há relatório, ele fica publicado e atualizado no GitHub Pages.
+
+| Camada | Projeto | O que prova | Resultado ao vivo |
+|---|---|---|---|
+| 🌐 Web + API | **[portfolio-qa-cypress](https://github.com/RaphaelLimaSouza/portfolio-qa-cypress)** | Cypress + TypeScript, Page Objects, massa dinâmica, coleção Postman/Newman e pipeline no Azure DevOps | [Pipeline](https://github.com/RaphaelLimaSouza/portfolio-qa-cypress/actions) |
+| 🌐 Web + API | **[portfolio-qa-selenium-java](https://github.com/RaphaelLimaSouza/portfolio-qa-selenium-java)** | Selenium 4 + Java 21 + JUnit 5, RestAssured, Selenium Grid em Docker e matriz Chrome/Firefox · 23 testes | [Relatório Allure](https://raphaellimasouza.github.io/portfolio-qa-selenium-java/) |
+| 📱 Mobile | **[portfolio-qa-appium](https://github.com/RaphaelLimaSouza/portfolio-qa-appium)** | Appium 3 + WebdriverIO 9 + TypeScript em app Android nativo, emulador dentro do CI, gestos e alertas nativos · 10 testes | [Relatório Allure](https://raphaellimasouza.github.io/portfolio-qa-appium/) |
+| ⚡ Performance | **[portfolio-qa-jmeter](https://github.com/RaphaelLimaSouza/portfolio-qa-jmeter)** | JMeter com smoke, carga e estresse, correlação de token e quality gate por taxa de erro e p95 | [Painel do JMeter](https://raphaellimasouza.github.io/portfolio-qa-jmeter/) |
+| 🤖 IA para QA | **[qa-skills](https://github.com/RaphaelLimaSouza/qa-skills)** | Skills para o Claude gerar casos de teste, abrir bugs, criar massa, revisar o que a IA gerou e montar o relatório de execução | [Validação](https://github.com/RaphaelLimaSouza/qa-skills/actions) |
+
+**Padrões em comum:** Page/Screen Objects, massa de dados isolada por execução, testes independentes entre si e README explicando as decisões técnicas. Nos projetos mais recentes também há versões travadas, Dependabot, Conventional Commits e CHANGELOG com SemVer.
 
 ## Stack
 
-<table>
-<tr><td><b>Automação de testes</b></td><td>
-<a href="https://www.cypress.io"><img src="https://img.shields.io/badge/Cypress-171717?style=flat-square&logo=cypress&logoColor=FE6A00" alt="Cypress" /></a> <a href="https://www.selenium.dev"><img src="https://img.shields.io/badge/Selenium-171717?style=flat-square&logo=selenium&logoColor=FE6A00" alt="Selenium" /></a> <a href="https://appium.io"><img src="https://img.shields.io/badge/Appium-171717?style=flat-square&logo=appium&logoColor=FE6A00" alt="Appium" /></a> <a href="https://webdriver.io"><img src="https://img.shields.io/badge/WebdriverIO-171717?style=flat-square&logo=webdriverio&logoColor=FE6A00" alt="WebdriverIO" /></a> <a href="https://www.browserstack.com"><img src="https://img.shields.io/badge/BrowserStack-171717?style=flat-square&logo=browserstack&logoColor=FE6A00" alt="BrowserStack" /></a> <a href="https://www.postman.com"><img src="https://img.shields.io/badge/Postman-171717?style=flat-square&logo=postman&logoColor=FE6A00" alt="Postman" /></a> <a href="https://rest-assured.io"><img src="https://img.shields.io/badge/RestAssured-171717?style=flat-square" alt="RestAssured" /></a> <a href="https://pytest.org"><img src="https://img.shields.io/badge/Pytest-171717?style=flat-square&logo=pytest&logoColor=FE6A00" alt="Pytest" /></a>
-</td></tr>
-<tr><td><b>Linguagens</b></td><td>
-<a href="https://www.typescriptlang.org"><img src="https://img.shields.io/badge/TypeScript-171717?style=flat-square&logo=typescript&logoColor=FE6A00" alt="TypeScript" /></a> <a href="https://developer.mozilla.org/docs/Web/JavaScript"><img src="https://img.shields.io/badge/JavaScript-171717?style=flat-square&logo=javascript&logoColor=FE6A00" alt="JavaScript" /></a> <a href="https://dev.java"><img src="https://img.shields.io/badge/Java-171717?style=flat-square&logo=openjdk&logoColor=FE6A00" alt="Java" /></a> <a href="https://www.python.org"><img src="https://img.shields.io/badge/Python-171717?style=flat-square&logo=python&logoColor=FE6A00" alt="Python" /></a> <a href="https://www.postgresql.org"><img src="https://img.shields.io/badge/SQL-171717?style=flat-square&logo=postgresql&logoColor=FE6A00" alt="SQL" /></a>
-</td></tr>
-<tr><td><b>CI/CD e infraestrutura</b></td><td>
-<a href="https://azure.microsoft.com/products/devops"><img src="https://img.shields.io/badge/Azure_DevOps-171717?style=flat-square&logo=azuredevops&logoColor=FE6A00" alt="Azure DevOps" /></a> <a href="https://github.com/features/actions"><img src="https://img.shields.io/badge/GitHub_Actions-171717?style=flat-square&logo=githubactions&logoColor=FE6A00" alt="GitHub Actions" /></a> <a href="https://kubernetes.io"><img src="https://img.shields.io/badge/Kubernetes-171717?style=flat-square&logo=kubernetes&logoColor=FE6A00" alt="Kubernetes" /></a> <a href="https://www.docker.com"><img src="https://img.shields.io/badge/Docker-171717?style=flat-square&logo=docker&logoColor=FE6A00" alt="Docker" /></a> <a href="https://git-scm.com"><img src="https://img.shields.io/badge/Git-171717?style=flat-square&logo=git&logoColor=FE6A00" alt="Git" /></a>
-</td></tr>
-</table>
-
-## Portfólios públicos
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**[portfolio-qa-cypress](https://github.com/RaphaelLimaSouza/portfolio-qa-cypress)**
-
-Cypress + TypeScript (E2E e API), Postman/Newman e pipeline no Azure DevOps. Page Objects, massa dinâmica e relatórios HTML.
-
-<a href="https://www.cypress.io"><img src="https://img.shields.io/badge/Cypress-171717?style=flat-square&logo=cypress&logoColor=FE6A00" alt="Cypress" /></a> <a href="https://www.typescriptlang.org"><img src="https://img.shields.io/badge/TypeScript-171717?style=flat-square&logo=typescript&logoColor=FE6A00" alt="TypeScript" /></a> <a href="https://www.postman.com"><img src="https://img.shields.io/badge/Postman-171717?style=flat-square&logo=postman&logoColor=FE6A00" alt="Postman" /></a> <a href="https://azure.microsoft.com/products/devops"><img src="https://img.shields.io/badge/Azure_DevOps-171717?style=flat-square&logo=azuredevops&logoColor=FE6A00" alt="Azure DevOps" /></a>
-
-</td>
-<td width="50%" valign="top">
-
-**[portfolio-qa-selenium-java](https://github.com/RaphaelLimaSouza/portfolio-qa-selenium-java)**
-
-Selenium 4 + Java 21 + JUnit 5, RestAssured, Selenium Grid em Docker e relatório Allure publicado no GitHub Pages. 23 testes de interface e API.
-
-<a href="https://www.selenium.dev"><img src="https://img.shields.io/badge/Selenium-171717?style=flat-square&logo=selenium&logoColor=FE6A00" alt="Selenium" /></a> <a href="https://dev.java"><img src="https://img.shields.io/badge/Java-171717?style=flat-square&logo=openjdk&logoColor=FE6A00" alt="Java" /></a> <a href="https://rest-assured.io"><img src="https://img.shields.io/badge/RestAssured-171717?style=flat-square" alt="RestAssured" /></a> <a href="https://azure.microsoft.com/products/devops"><img src="https://img.shields.io/badge/Azure_DevOps-171717?style=flat-square&logo=azuredevops&logoColor=FE6A00" alt="Azure DevOps" /></a>
-
-</td>
-</tr>
-</table>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**[portfolio-qa-jmeter](https://github.com/RaphaelLimaSouza/portfolio-qa-jmeter)**
-
-Performance com Apache JMeter: smoke, carga e estresse na API ServeRest, quality gate por taxa de erro e p95 e relatório HTML publicado no GitHub Pages.
-
-<a href="https://jmeter.apache.org"><img src="https://img.shields.io/badge/JMeter-171717?style=flat-square&logo=apachejmeter&logoColor=FE6A00" alt="JMeter" /></a> <a href="https://github.com/features/actions"><img src="https://img.shields.io/badge/GitHub_Actions-171717?style=flat-square&logo=githubactions&logoColor=FE6A00" alt="GitHub Actions" /></a> <a href="https://azure.microsoft.com/products/devops"><img src="https://img.shields.io/badge/Azure_DevOps-171717?style=flat-square&logo=azuredevops&logoColor=FE6A00" alt="Azure DevOps" /></a>
-
-</td>
-<td width="50%" valign="top">
-
-**[qa-skills](https://github.com/RaphaelLimaSouza/qa-skills)** · IA aplicada a testes
-
-Skills para o Claude gerar casos de teste, abrir bugs, criar massa de dados, revisar o que a IA gerou e montar o relatório de execução, com validação automática no GitHub Actions.
-
-<a href="https://docs.claude.com/en/docs/agents-and-tools/agent-skills/overview"><img src="https://img.shields.io/badge/Agent_Skills-171717?style=flat-square&logo=anthropic&logoColor=FE6A00" alt="Agent Skills" /></a> <a href="https://www.python.org"><img src="https://img.shields.io/badge/Python-171717?style=flat-square&logo=python&logoColor=FE6A00" alt="Python" /></a> <a href="https://github.com/features/actions"><img src="https://img.shields.io/badge/GitHub_Actions-171717?style=flat-square&logo=githubactions&logoColor=FE6A00" alt="GitHub Actions" /></a>
-
-</td>
-</tr>
-</table>
+| Área | Ferramentas |
+|---|---|
+| **Web e API** | Cypress · Selenium · WebdriverIO · Postman/Newman · RestAssured · Pytest |
+| **Mobile** | Appium · UiAutomator2 · BrowserStack · emulador Android no CI |
+| **Performance** | Apache JMeter |
+| **IA aplicada a testes** | Claude · Agent Skills · MCP |
+| **Linguagens** | TypeScript · JavaScript · Java · Python · SQL |
+| **CI/CD e infraestrutura** | Azure DevOps · GitHub Actions · Docker · Selenium Grid · Kubernetes · Git |
+| **Relatórios** | Allure · JMeter HTML Dashboard · resumo no pipeline |
 
 ## Projetos privados
 
-> Código de empresa e de clientes fica em repositórios privados. Abaixo, o que cada projeto faz; detalhes técnicos eu apresento em entrevista.
+> Código de empresa e de clientes fica em repositórios privados. Abaixo, o que cada projeto faz; os detalhes técnicos eu apresento em entrevista.
 
 | Projeto | O que é | Stack |
 |---|---|---|
-| **Automação · mercado financeiro** | Monorepo de qualidade: E2E web, mobile em dispositivos reais e releases automatizadas | <a href="https://www.cypress.io"><img src="https://img.shields.io/badge/Cypress-171717?style=flat-square&logo=cypress&logoColor=FE6A00" alt="Cypress" /></a> <a href="https://appium.io"><img src="https://img.shields.io/badge/Appium-171717?style=flat-square&logo=appium&logoColor=FE6A00" alt="Appium" /></a> <a href="https://www.python.org"><img src="https://img.shields.io/badge/Python-171717?style=flat-square&logo=python&logoColor=FE6A00" alt="Python" /></a> <a href="https://azure.microsoft.com/products/devops"><img src="https://img.shields.io/badge/Azure_DevOps-171717?style=flat-square&logo=azuredevops&logoColor=FE6A00" alt="Azure DevOps" /></a> |
+| **Automação · mercado financeiro** | Monorepo de qualidade: E2E web, mobile em dispositivos reais e releases automatizadas | Cypress · Appium · Python · Azure DevOps |
 | **Lima Digital** | Site da minha agência no RJ: sites, landing pages, fotografia e drone | Web |
 | **CTI CrossBox** | Site para um box de cross training em Belford Roxo (RJ) | Web |
 | **GeradorVoz** | Ferramenta para gerar narração em áudio a partir de texto | — |
 
+---
+
+<p align="center">
+  Quer conversar sobre qualidade, automação ou IA aplicada a testes? Me chama no <a href="https://www.linkedin.com/in/raphael-lima-souza/">LinkedIn</a>.
+</p>
