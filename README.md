@@ -13,7 +13,6 @@
 
 QA Sênior e Tech Lead no **mercado financeiro**, responsável pela qualidade de uma plataforma de investimentos com versões web e mobile.
 Meu foco é **automação que roda de verdade no pipeline**: testes E2E, testes mobile em dispositivos reais e automação do fluxo de release no Azure DevOps.
-Em paralelo, construo o **FinClara**, um app de finanças pessoais para o mercado brasileiro.
 
 | | |
 |---|---|
@@ -33,9 +32,6 @@ Em paralelo, construo o **FinClara**, um app de finanças pessoais para o mercad
 </td></tr>
 <tr><td><b>CI/CD e infraestrutura</b></td><td>
 <a href="https://azure.microsoft.com/products/devops"><img src="https://img.shields.io/badge/Azure_DevOps-171717?style=flat-square&logo=azuredevops&logoColor=FE6A00" alt="Azure DevOps" /></a> <a href="https://github.com/features/actions"><img src="https://img.shields.io/badge/GitHub_Actions-171717?style=flat-square&logo=githubactions&logoColor=FE6A00" alt="GitHub Actions" /></a> <a href="https://kubernetes.io"><img src="https://img.shields.io/badge/Kubernetes-171717?style=flat-square&logo=kubernetes&logoColor=FE6A00" alt="Kubernetes" /></a> <a href="https://www.docker.com"><img src="https://img.shields.io/badge/Docker-171717?style=flat-square&logo=docker&logoColor=FE6A00" alt="Docker" /></a> <a href="https://git-scm.com"><img src="https://img.shields.io/badge/Git-171717?style=flat-square&logo=git&logoColor=FE6A00" alt="Git" /></a>
-</td></tr>
-<tr><td><b>Produto (FinClara)</b></td><td>
-<a href="https://nextjs.org"><img src="https://img.shields.io/badge/Next.js-171717?style=flat-square&logo=nextdotjs&logoColor=FE6A00" alt="Next.js" /></a> <a href="https://react.dev"><img src="https://img.shields.io/badge/React-171717?style=flat-square&logo=react&logoColor=FE6A00" alt="React" /></a> <a href="https://www.prisma.io"><img src="https://img.shields.io/badge/Prisma-171717?style=flat-square&logo=prisma&logoColor=FE6A00" alt="Prisma" /></a> <a href="https://supabase.com"><img src="https://img.shields.io/badge/Supabase-171717?style=flat-square&logo=supabase&logoColor=FE6A00" alt="Supabase" /></a> <a href="https://vercel.com"><img src="https://img.shields.io/badge/Vercel-171717?style=flat-square&logo=vercel&logoColor=FE6A00" alt="Vercel" /></a>
 </td></tr>
 </table>
 
@@ -70,7 +66,6 @@ Selenium 4 + Java 17 + JUnit 5, RestAssured, Allure e execução paralela. 23 te
 
 | Projeto | O que é | Stack |
 |---|---|---|
-| **FinClara** | App de finanças pessoais: importação de extratos OFX com deduplicação, 2FA e LGPD | <a href="https://nextjs.org"><img src="https://img.shields.io/badge/Next.js-171717?style=flat-square&logo=nextdotjs&logoColor=FE6A00" alt="Next.js" /></a> <a href="https://www.typescriptlang.org"><img src="https://img.shields.io/badge/TypeScript-171717?style=flat-square&logo=typescript&logoColor=FE6A00" alt="TypeScript" /></a> <a href="https://www.prisma.io"><img src="https://img.shields.io/badge/Prisma-171717?style=flat-square&logo=prisma&logoColor=FE6A00" alt="Prisma" /></a> <a href="https://supabase.com"><img src="https://img.shields.io/badge/Supabase-171717?style=flat-square&logo=supabase&logoColor=FE6A00" alt="Supabase" /></a> |
 | **Automação · mercado financeiro** | Monorepo de qualidade: E2E web, mobile em dispositivos reais e releases automatizadas | <a href="https://www.cypress.io"><img src="https://img.shields.io/badge/Cypress-171717?style=flat-square&logo=cypress&logoColor=FE6A00" alt="Cypress" /></a> <a href="https://appium.io"><img src="https://img.shields.io/badge/Appium-171717?style=flat-square&logo=appium&logoColor=FE6A00" alt="Appium" /></a> <a href="https://www.python.org"><img src="https://img.shields.io/badge/Python-171717?style=flat-square&logo=python&logoColor=FE6A00" alt="Python" /></a> <a href="https://azure.microsoft.com/products/devops"><img src="https://img.shields.io/badge/Azure_DevOps-171717?style=flat-square&logo=azuredevops&logoColor=FE6A00" alt="Azure DevOps" /></a> |
 | **Lima Digital** | Site da minha agência no RJ: sites, landing pages, fotografia e drone | Web |
 | **CTI CrossBox** | Site para um box de cross training em Belford Roxo (RJ) | Web |
