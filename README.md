@@ -52,7 +52,7 @@ Cypress + TypeScript (E2E e API), Postman/Newman e pipeline no Azure DevOps. Pag
 
 **[portfolio-qa-selenium-java](https://github.com/RaphaelLimaSouza/portfolio-qa-selenium-java)**
 
-Selenium 4 + Java 17 + JUnit 5, RestAssured, Allure e execução paralela. 23 testes de interface e API.
+Selenium 4 + Java 21 + JUnit 5, RestAssured, Selenium Grid em Docker e relatório Allure publicado no GitHub Pages. 23 testes de interface e API.
 
 <a href="https://www.selenium.dev"><img src="https://img.shields.io/badge/Selenium-171717?style=flat-square&logo=selenium&logoColor=FE6A00" alt="Selenium" /></a> <a href="https://dev.java"><img src="https://img.shields.io/badge/Java-171717?style=flat-square&logo=openjdk&logoColor=FE6A00" alt="Java" /></a> <a href="https://rest-assured.io"><img src="https://img.shields.io/badge/RestAssured-171717?style=flat-square" alt="RestAssured" /></a> <a href="https://azure.microsoft.com/products/devops"><img src="https://img.shields.io/badge/Azure_DevOps-171717?style=flat-square&logo=azuredevops&logoColor=FE6A00" alt="Azure DevOps" /></a>
 
